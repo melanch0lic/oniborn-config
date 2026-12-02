@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "1.6.0",
+      "build": 10,
+      "date": "2026-12-02",
+      "notes": [
+        "New combat effects: fire, lightning, slashes and ground-shaking blows",
+        "Bosses strike with new attack animations; Shuten-dōji and Nue redrawn",
+        "New icons for every technique and signature ability",
+        "Souls ring as you gather them; new sounds for Ōkubi's and Nue's leaps",
+        "Share your run's result card with your Hunter Score",
+        "Your run's Hunter Score in the pause menu",
+        "Sounds load faster at launch"
+      ]
+    },
+    {
       "version": "1.5.0",
       "build": 9,
       "date": "2026-11-25",
