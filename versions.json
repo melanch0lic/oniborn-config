@@ -120,13 +120,122 @@
     }
   },
   "ios": {
-    "enabled": false,
-    "latestVersion": "1.4.1",
-    "latestBuild": 8,
+    "enabled": true,
+    "latestVersion": "1.6.0",
+    "latestBuild": 10,
     "minSupportedBuild": 1,
     "forceUpdateEnabled": false,
-    "storeUrl": null,
-    "releaseNotes": {}
+    "storeUrl": "https://apps.apple.com/app/id6839408717",
+    "releaseNotes": {
+      "en": [
+        "New combat effects: fire, lightning, slashes and ground-shaking blows",
+        "Bosses strike with new attack animations; Shuten-dōji and Nue redrawn",
+        "New icons for every technique and signature ability",
+        "Souls ring as you gather them; new sounds for Ōkubi's and Nue's leaps",
+        "Share your run's result card with your Hunter Score",
+        "Your run's Hunter Score in the pause menu",
+        "Sounds load faster at launch"
+      ],
+      "de": [
+        "Neue Kampfeffekte: Feuer, Blitze, Schnitte und Schläge, die den Boden erschüttern",
+        "Bosse greifen mit neuen Animationen an; Shuten-dōji und Nue neu gezeichnet",
+        "Neue Symbole für jede Technik und jede Spezialfähigkeit",
+        "Seelen klingen beim Einsammeln; neue Sounds für die Sprünge von Ōkubi und Nue",
+        "Teile die Ergebniskarte deines Laufs mit deinen Jägerpunkten",
+        "Die Jägerpunkte des Laufs im Pausenmenü",
+        "Sounds laden beim Start schneller"
+      ],
+      "es": [
+        "Nuevos efectos de combate: fuego, rayos, cortes y golpes que sacuden el suelo",
+        "Los jefes atacan con nuevas animaciones; Shuten-dōji y Nue redibujados",
+        "Nuevos iconos para cada técnica y habilidad especial",
+        "Las almas suenan al recogerlas; nuevos sonidos para los saltos de Ōkubi y Nue",
+        "Comparte la tarjeta de resultado de tu partida con tu puntuación de cazador",
+        "La puntuación de cazador de la partida en el menú de pausa",
+        "Los sonidos cargan más rápido al iniciar"
+      ],
+      "fr": [
+        "Nouveaux effets de combat : feu, foudre, entailles et coups qui font trembler le sol",
+        "Les boss attaquent avec de nouvelles animations ; Shuten-dōji et Nue redessinés",
+        "Nouvelles icônes pour chaque technique et capacité spéciale",
+        "Les âmes tintent quand vous les récoltez ; nouveaux sons des bonds d'Ōkubi et de Nue",
+        "Partagez la carte de résultat de votre partie avec votre score de chasseur",
+        "Le score de chasseur de la partie dans le menu pause",
+        "Les sons se chargent plus vite au lancement"
+      ],
+      "it": [
+        "Nuovi effetti di combattimento: fuoco, fulmini, fendenti e colpi che scuotono il suolo",
+        "I boss attaccano con nuove animazioni; Shuten-dōji e Nue ridisegnati",
+        "Nuove icone per ogni tecnica e abilità speciale",
+        "Le anime risuonano quando le raccogli; nuovi suoni per i balzi di Ōkubi e Nue",
+        "Condividi la scheda del risultato della partita con il punteggio del cacciatore",
+        "Il punteggio del cacciatore della partita nel menu di pausa",
+        "I suoni si caricano più in fretta all'avvio"
+      ],
+      "ja": [
+        "戦闘エフェクトを一新：炎、雷、斬撃、大地を揺るがす一撃",
+        "ボスの攻撃に新しいアニメーション、酒呑童子と鵺を描き直し",
+        "すべての技と奥義に新しいアイコン",
+        "魂を集めると鈴が鳴るように、大首と鵺の跳躍に新しい効果音",
+        "ハンタースコア入りの結果カードをシェア",
+        "ポーズメニューに今回のハンタースコアを表示",
+        "起動時の効果音の読み込みを高速化"
+      ],
+      "nl": [
+        "Nieuwe gevechtseffecten: vuur, bliksem, sneden en slagen die de grond doen beven",
+        "Eindbazen vallen aan met nieuwe animaties; Shuten-dōji en Nue opnieuw getekend",
+        "Nieuwe iconen voor elke techniek en speciale vaardigheid",
+        "Zielen klinken als je ze verzamelt; nieuwe geluiden voor de sprongen van Ōkubi en Nue",
+        "Deel de resultaatkaart van je run met je jagersscore",
+        "De jagersscore van de run in het pauzemenu",
+        "Geluiden laden sneller bij het opstarten"
+      ],
+      "pl": [
+        "Nowe efekty walki: ogień, błyskawice, cięcia i ciosy, od których drży ziemia",
+        "Bossowie atakują z nowymi animacjami; Shuten-dōji i Nue przerysowani",
+        "Nowe ikony dla każdej techniki i umiejętności specjalnej",
+        "Dusze dźwięczą przy zbieraniu; nowe dźwięki skoków Ōkubi i Nue",
+        "Udostępnij kartę wyniku wyprawy z wynikiem łowcy",
+        "Wynik łowcy z wyprawy w menu pauzy",
+        "Dźwięki wczytują się szybciej przy starcie"
+      ],
+      "pt": [
+        "Novos efeitos de combate: fogo, raios, cortes e golpes que fazem o chão tremer",
+        "Os chefes atacam com novas animações; Shuten-dōji e Nue redesenhados",
+        "Novos ícones para cada técnica e habilidade especial",
+        "As almas soam ao serem coletadas; novos sons para os saltos de Ōkubi e Nue",
+        "Compartilhe o cartão de resultado da partida com sua pontuação de caçador",
+        "A pontuação de caçador da partida no menu de pausa",
+        "Os sons carregam mais rápido ao abrir o jogo"
+      ],
+      "ru": [
+        "Новые эффекты боя: огонь, молнии, взмахи клинка и удары, от которых дрожит земля",
+        "Боссы атакуют с новой анимацией; Сютэн-додзи и Нуэ перерисованы",
+        "Новые иконки для всех техник и особых приёмов",
+        "Души звенят, когда вы их собираете; новые звуки прыжков Окуби и Нуэ",
+        "Делитесь карточкой результата забега со счётом охотника",
+        "Счёт охотника за забег в меню паузы",
+        "Звуки загружаются быстрее при запуске"
+      ],
+      "tr": [
+        "Yeni savaş efektleri: ateş, yıldırım, kılıç darbeleri ve yeri sarsan vuruşlar",
+        "Bosslar yeni animasyonlarla saldırıyor; Shuten-dōji ve Nue yeniden çizildi",
+        "Her teknik ve özel yetenek için yeni simgeler",
+        "Ruhlar toplanırken çınlıyor; Ōkubi ve Nue'nun sıçrayışlarına yeni sesler",
+        "Avcı Puanını içeren sonuç kartını paylaş",
+        "Oyunun Avcı Puanı duraklatma menüsünde",
+        "Sesler açılışta daha hızlı yükleniyor"
+      ],
+      "uk": [
+        "Нові ефекти бою: вогонь, блискавки, змахи клинка й удари, від яких тремтить земля",
+        "Боси атакують з новою анімацією; Сютен-додзі та Нуе перемальовано",
+        "Нові іконки для всіх технік і особливих прийомів",
+        "Душі дзвенять, коли ви їх збираєте; нові звуки стрибків Окубі та Нуе",
+        "Діліться карткою результату забігу з рахунком мисливця",
+        "Рахунок мисливця за забіг у меню паузи",
+        "Звуки завантажуються швидше під час запуску"
+      ]
+    }
   },
   "settings": {
     "reminderIntervalHours": 24,
