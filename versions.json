@@ -109,119 +109,107 @@
   },
   "ios": {
     "enabled": true,
-    "latestVersion": "1.6.0",
-    "latestBuild": 10,
+    "latestVersion": "1.7.0",
+    "latestBuild": 11,
     "minSupportedBuild": 1,
     "forceUpdateEnabled": false,
     "storeUrl": "https://apps.apple.com/app/id6839408717",
     "releaseNotes": {
       "en": [
-        "New combat effects: fire, lightning, slashes and ground-shaking blows",
-        "Bosses strike with new attack animations; Shuten-dōji and Nue redrawn",
-        "New icons for every technique and signature ability",
-        "Souls ring as you gather them; new sounds for Ōkubi's and Nue's leaps",
-        "Share your run's result card with your Hunter Score",
-        "Your run's Hunter Score in the pause menu",
-        "Sounds load faster at launch"
+        "Your relic now shows on your samurai: oni horns, a soul lantern, a bell, a whirlwind of leaves and more",
+        "Bosses' soul barrages redrawn",
+        "Send feedback right from Settings, with a screenshot if you like",
+        "Master volume in Settings",
+        "Settings can be opened from the pause menu",
+        "Bestiary unlocks play only once; Hall of Legends tabs switch reliably"
       ],
       "de": [
-        "Neue Kampfeffekte: Feuer, Blitze, Schnitte und Schläge, die den Boden erschüttern",
-        "Bosse greifen mit neuen Animationen an; Shuten-dōji und Nue neu gezeichnet",
-        "Neue Symbole für jede Technik und jede Spezialfähigkeit",
-        "Seelen klingen beim Einsammeln; neue Sounds für die Sprünge von Ōkubi und Nue",
-        "Teile die Ergebniskarte deines Laufs mit deinen Jägerpunkten",
-        "Die Jägerpunkte des Laufs im Pausenmenü",
-        "Sounds laden beim Start schneller"
+        "Dein Relikt ist jetzt an deinem Samurai zu sehen: Oni-Hörner, eine Seelenlaterne, eine Glocke, ein Blätterwirbel und mehr",
+        "Seelensalven der Bosse neu gezeichnet",
+        "Sende Feedback direkt aus den Einstellungen, auf Wunsch mit Screenshot",
+        "Gesamtlautstärke in den Einstellungen",
+        "Einstellungen aus dem Pausenmenü erreichbar",
+        "Bestiarium-Einträge werden nur einmal enthüllt; die Tabs der Halle der Legenden wechseln zuverlässig"
       ],
       "es": [
-        "Nuevos efectos de combate: fuego, rayos, cortes y golpes que sacuden el suelo",
-        "Los jefes atacan con nuevas animaciones; Shuten-dōji y Nue redibujados",
-        "Nuevos iconos para cada técnica y habilidad especial",
-        "Las almas suenan al recogerlas; nuevos sonidos para los saltos de Ōkubi y Nue",
-        "Comparte la tarjeta de resultado de tu partida con tu puntuación de cazador",
-        "La puntuación de cazador de la partida en el menú de pausa",
-        "Los sonidos cargan más rápido al iniciar"
+        "Tu reliquia ahora se ve en tu samurái: cuernos de oni, una linterna de almas, una campana, un torbellino de hojas y más",
+        "Las ráfagas de almas de los jefes, redibujadas",
+        "Envía comentarios desde los Ajustes, con captura si quieres",
+        "Volumen general en los Ajustes",
+        "Abre los Ajustes desde el menú de pausa",
+        "Las entradas del Bestiario se revelan una sola vez; las pestañas del Salón de las Leyendas cambian sin fallos"
       ],
       "fr": [
-        "Nouveaux effets de combat : feu, foudre, entailles et coups qui font trembler le sol",
-        "Les boss attaquent avec de nouvelles animations ; Shuten-dōji et Nue redessinés",
-        "Nouvelles icônes pour chaque technique et capacité spéciale",
-        "Les âmes tintent quand vous les récoltez ; nouveaux sons des bonds d'Ōkubi et de Nue",
-        "Partagez la carte de résultat de votre partie avec votre score de chasseur",
-        "Le score de chasseur de la partie dans le menu pause",
-        "Les sons se chargent plus vite au lancement"
+        "Votre relique apparaît désormais sur votre samouraï : cornes d'oni, lanterne des âmes, cloche, tourbillon de feuilles et plus",
+        "Salves d'âmes des boss redessinées",
+        "Envoyez votre avis depuis les Paramètres, avec une capture si vous le souhaitez",
+        "Volume général dans les Paramètres",
+        "Paramètres accessibles depuis le menu pause",
+        "Les entrées du Bestiaire ne se dévoilent qu'une fois ; les onglets du Panthéon des légendes changent sans accroc"
       ],
       "it": [
-        "Nuovi effetti di combattimento: fuoco, fulmini, fendenti e colpi che scuotono il suolo",
-        "I boss attaccano con nuove animazioni; Shuten-dōji e Nue ridisegnati",
-        "Nuove icone per ogni tecnica e abilità speciale",
-        "Le anime risuonano quando le raccogli; nuovi suoni per i balzi di Ōkubi e Nue",
-        "Condividi la scheda del risultato della partita con il punteggio del cacciatore",
-        "Il punteggio del cacciatore della partita nel menu di pausa",
-        "I suoni si caricano più in fretta all'avvio"
+        "La tua reliquia ora si vede sul samurai: corna di oni, una lanterna delle anime, una campana, un turbine di foglie e altro",
+        "Raffiche di anime dei boss ridisegnate",
+        "Invia feedback direttamente dalle Impostazioni, anche con uno screenshot",
+        "Volume generale nelle Impostazioni",
+        "Impostazioni apribili dal menu di pausa",
+        "Le voci del Bestiario si svelano una sola volta; le schede della Sala delle Leggende cambiano senza intoppi"
       ],
       "ja": [
-        "戦闘エフェクトを一新：炎、雷、斬撃、大地を揺るがす一撃",
-        "ボスの攻撃に新しいアニメーション、酒呑童子と鵺を描き直し",
-        "すべての技と奥義に新しいアイコン",
-        "魂を集めると鈴が鳴るように、大首と鵺の跳躍に新しい効果音",
-        "ハンタースコア入りの結果カードをシェア",
-        "ポーズメニューに今回のハンタースコアを表示",
-        "起動時の効果音の読み込みを高速化"
+        "持っている遺物が侍の姿に表れるように：鬼の角、魂の灯籠、鐘、木の葉のつむじ風など",
+        "ボスの魂の弾幕を描き直し",
+        "設定からフィードバックを送信できるように（スクリーンショットも添付可）",
+        "設定に全体音量を追加",
+        "ポーズメニューから設定を開けるように",
+        "妖怪図鑑の解放演出は一度だけに。英雄の殿堂のタブ切り替えを安定化"
       ],
       "nl": [
-        "Nieuwe gevechtseffecten: vuur, bliksem, sneden en slagen die de grond doen beven",
-        "Eindbazen vallen aan met nieuwe animaties; Shuten-dōji en Nue opnieuw getekend",
-        "Nieuwe iconen voor elke techniek en speciale vaardigheid",
-        "Zielen klinken als je ze verzamelt; nieuwe geluiden voor de sprongen van Ōkubi en Nue",
-        "Deel de resultaatkaart van je run met je jagersscore",
-        "De jagersscore van de run in het pauzemenu",
-        "Geluiden laden sneller bij het opstarten"
+        "Je relikwie is nu te zien op je samoerai: oni-hoorns, een zielenlantaarn, een bel, een wervelwind van bladeren en meer",
+        "Zielensalvo's van de bazen opnieuw getekend",
+        "Stuur feedback vanuit Instellingen, desgewenst met een screenshot",
+        "Totaal volume in Instellingen",
+        "Instellingen te openen vanuit het pauzemenu",
+        "Bestiarium-items onthullen zich maar één keer; de tabbladen van de Hal der Legenden wisselen betrouwbaar"
       ],
       "pl": [
-        "Nowe efekty walki: ogień, błyskawice, cięcia i ciosy, od których drży ziemia",
-        "Bossowie atakują z nowymi animacjami; Shuten-dōji i Nue przerysowani",
-        "Nowe ikony dla każdej techniki i umiejętności specjalnej",
-        "Dusze dźwięczą przy zbieraniu; nowe dźwięki skoków Ōkubi i Nue",
-        "Udostępnij kartę wyniku wyprawy z wynikiem łowcy",
-        "Wynik łowcy z wyprawy w menu pauzy",
-        "Dźwięki wczytują się szybciej przy starcie"
+        "Twoja relikwia jest teraz widoczna na samuraju: rogi oni, latarnia dusz, dzwon, wir liści i więcej",
+        "Nowy wygląd salw dusz bossów",
+        "Wysyłaj opinie prosto z Ustawień, jeśli chcesz, ze zrzutem ekranu",
+        "Głośność ogólna w Ustawieniach",
+        "Ustawienia dostępne z menu pauzy",
+        "Wpisy Bestiariusza odsłaniają się tylko raz; karty Sali Legend przełączają się niezawodnie"
       ],
       "pt": [
-        "Novos efeitos de combate: fogo, raios, cortes e golpes que fazem o chão tremer",
-        "Os chefes atacam com novas animações; Shuten-dōji e Nue redesenhados",
-        "Novos ícones para cada técnica e habilidade especial",
-        "As almas soam ao serem coletadas; novos sons para os saltos de Ōkubi e Nue",
-        "Compartilhe o cartão de resultado da partida com sua pontuação de caçador",
-        "A pontuação de caçador da partida no menu de pausa",
-        "Os sons carregam mais rápido ao abrir o jogo"
+        "Sua relíquia agora aparece no samurai: chifres de oni, uma lanterna das almas, um sino, um redemoinho de folhas e mais",
+        "Rajadas de almas dos chefes redesenhadas",
+        "Envie feedback direto das Configurações, com captura de tela se quiser",
+        "Volume geral nas Configurações",
+        "Configurações acessíveis pelo menu de pausa",
+        "As entradas do Bestiário se revelam só uma vez; as abas do Salão das Lendas trocam sem falhas"
       ],
       "ru": [
-        "Новые эффекты боя: огонь, молнии, взмахи клинка и удары, от которых дрожит земля",
-        "Боссы атакуют с новой анимацией; Сютэн-додзи и Нуэ перерисованы",
-        "Новые иконки для всех техник и особых приёмов",
-        "Души звенят, когда вы их собираете; новые звуки прыжков Окуби и Нуэ",
-        "Делитесь карточкой результата забега со счётом охотника",
-        "Счёт охотника за забег в меню паузы",
-        "Звуки загружаются быстрее при запуске"
+        "Реликвия теперь видна на самурае: рога они, фонарь душ, колокол, вихрь листьев и другое",
+        "Перерисованы залпы душ у боссов",
+        "Отправляйте отзыв прямо из настроек, при желании со скриншотом",
+        "Общая громкость в настройках",
+        "Настройки открываются из меню паузы",
+        "Записи бестиария открываются только один раз; вкладки Зала легенд переключаются без сбоев"
       ],
       "tr": [
-        "Yeni savaş efektleri: ateş, yıldırım, kılıç darbeleri ve yeri sarsan vuruşlar",
-        "Bosslar yeni animasyonlarla saldırıyor; Shuten-dōji ve Nue yeniden çizildi",
-        "Her teknik ve özel yetenek için yeni simgeler",
-        "Ruhlar toplanırken çınlıyor; Ōkubi ve Nue'nun sıçrayışlarına yeni sesler",
-        "Avcı Puanını içeren sonuç kartını paylaş",
-        "Oyunun Avcı Puanı duraklatma menüsünde",
-        "Sesler açılışta daha hızlı yükleniyor"
+        "Kalıntın artık samurayında görünüyor: oni boynuzları, ruh feneri, çan, yaprak girdabı ve dahası",
+        "Boss'ların ruh yaylımları yeniden çizildi",
+        "Ayarlar'dan doğrudan geri bildirim gönder, istersen ekran görüntüsüyle",
+        "Ayarlar'da genel ses seviyesi",
+        "Ayarlar artık duraklatma menüsünden açılabiliyor",
+        "Canavar Kitabı kayıtları yalnızca bir kez açılıyor; Efsaneler Salonu sekmeleri sorunsuz geçiş yapıyor"
       ],
       "uk": [
-        "Нові ефекти бою: вогонь, блискавки, змахи клинка й удари, від яких тремтить земля",
-        "Боси атакують з новою анімацією; Сютен-додзі та Нуе перемальовано",
-        "Нові іконки для всіх технік і особливих прийомів",
-        "Душі дзвенять, коли ви їх збираєте; нові звуки стрибків Окубі та Нуе",
-        "Діліться карткою результату забігу з рахунком мисливця",
-        "Рахунок мисливця за забіг у меню паузи",
-        "Звуки завантажуються швидше під час запуску"
+        "Реліквія тепер видна на самураї: роги оні, ліхтар душ, дзвін, вихор листя та інше",
+        "Перемальовано залпи душ у босів",
+        "Надсилайте відгук просто з налаштувань, за бажанням зі скриншотом",
+        "Загальна гучність у налаштуваннях",
+        "Налаштування відкриваються з меню паузи",
+        "Записи бестіарію відкриваються лише раз; вкладки Зали легенд перемикаються без збоїв"
       ]
     }
   },
