@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.7.0",
+      "build": 11,
+      "date": "2026-12-05",
+      "notes": [
+        "Your relic now shows on your samurai: oni horns, a soul lantern, a bell, a whirlwind of leaves and more",
+        "Bosses' soul barrages redrawn",
+        "Send feedback right from Settings, with a screenshot if you like",
+        "Master volume in Settings",
+        "Settings can be opened from the pause menu",
+        "Bestiary unlocks play only once; Hall of Legends tabs switch reliably"
+      ]
+    },
+    {
       "version": "1.6.0",
       "build": 10,
       "date": "2026-12-02",
